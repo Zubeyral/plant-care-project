@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zubeyr's Virtual Plant Care Assistant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-sticker">🌱</div>
+                <div>
+                    <h1>Zubeyr's Plant Care</h1>
+                    <span>Virtual Plant Care Assistant</span>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-page="home"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="about"><i class="fas fa-user"></i> About</a></li>
+                    <li><a href="#" class="nav-link" data-page="services"><i class="fas fa-seedling"></i> Services</a></li>
+                    <li><a href="#" class="nav-link" data-page="help"><i class="fas fa-question-circle"></i> Help</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home-page" class="page active">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-subtitle">PROFESSIONAL PLANT CARE SOLUTIONS</div>
+                <h1>Your Personal Virtual Plant Care Assistant</h1>
+                <p>Zubeyr's Plant Care Assistant helps you nurture your indoor garden with personalized watering schedules, expert care tips, and timely reminders.</p>
+                <a href="#" class="nav-link cta-button" data-page="services"><i class="fas fa-leaf"></i> Explore Our Services</a>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section-title"><h2>Powerful Plant Care Features</h2></div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-tint"></i></div>
+                        <h3>Smart Watering Tracker</h3>
+                        <p>Log all your houseplants and track personalized watering schedules.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+                        <h3>Plant-Specific Care Tips</h3>
+                        <p>Access detailed care instructions for hundreds of plant varieties.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-bell"></i></div>
+                        <h3>Automated Reminders</h3>
+                        <p>Receive timely notifications for all plant care tasks.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background-color: var(--gray);" id="plants">
+            <div class="container">
+                <div class="section-title"><h2>Popular Houseplants</h2></div>
+                <div class="plants-grid" id="plantsGrid"></div>
+            </div>
+        </section>
+    </section>
+
+    <section id="about-page" class="page">
+        <div class="container">
+            <div class="about-container">
+                <div class="about-sticker">
+                    <div class="profile-sticker">👨</div>
+                    <h3 style="color: var(--white);">Zubeyr Ali Nor</h3>
+                </div>
+                <div class="about-content">
+                    <h2>Bringing Technology & Nature Together</h2>
+                    <p>I'm Zubeyr Ali Nor (ID: c5240059), a professional web developer and multimedia specialist based in Karaan, Somalia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="copyright">
+            <p>&copy; 2026 Zubeyr Ali Nor (ID: c5240059). All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="plantModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal"><i class="fas fa-times"></i></button>
+            <div class="plant-detail-header">
+                <h2 id="modalPlantName"></h2>
+                <div class="scientific" id="modalPlantScientific"></div>
+            </div>
+            <div class="plant-detail-content">
+                <div class="plant-image-container"><div class="plant-detail-image" id="modalPlantEmoji"></div></div>
+                <div class="care-section"><ul id="modalCareTips"></ul><p id="modalWateringSchedule"></p></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
